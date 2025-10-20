@@ -1,0 +1,9 @@
+{
+  "name": "com.ran-utils.singleton",
+  "version": "1.0.0",
+  "displayName": "Ran Utils - Singleton",
+  "description": "A collection of singleton utilities for Unity.",
+  "unity": "6000.2",
+  "unityRelease": "6f2",
+  "author": "khalishzhafran"
+}
